@@ -49,7 +49,7 @@ export function initCatalog() {
 // Catalog
 function createPluginCard(plugin) {
   const article = document.createElement("article");
-  article.className = "border-2 border-gray-200 pl-6 py-6";
+  article.className = "border-2 border-gray-200 w-[98%] pl-6 py-6 shadow";
 
   const name = document.createElement("h3");
   name.className = "text-3xl";
