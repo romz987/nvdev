@@ -45,11 +45,39 @@ export function initCatalog() {
   updateCatalog();
 }
 
+/* ==========================================================================
+   Creating HTML elements
+   ========================================================================== */
 
-// Catalog
-function createPluginCard(plugin) {
+// Post card
+function createPostCard(plugin) {
   const article = document.createElement("article");
   article.className = "border-2 border-gray-200 w-[98%] pl-6 py-6 shadow";
+
+  const title = document.createElement("h3");
+  name.className = "text-3xl";
+  name.textContent = plugin.repo;
+
+  const desc = document.createElement("p");
+  desc.className = "pt-2";
+  desc.textContent = plugin.description;
+
+  const date = document.createElement("p");
+  desc.className = "pt-2";
+  desc.textContent = plugin.description;
+
+  const tags = document.createElement("p");
+  tags.className = "pt-2 text-sm italic";
+  tags.textContent = `tags: ${plugin.tags.join(", ")}`;
+
+  article.append(title, desc, date, tags);
+  return article;
+}
+
+// Plugin card
+function createPluginCard(plugin) {
+  const article = document.createElement("article");
+  article.className = "border-2 border-gray-200 w-[98%] p-6 shadow";
 
   const name = document.createElement("h3");
   name.className = "text-3xl";
