@@ -9,7 +9,7 @@ export const posts = [
   },
   {
     title: 'Why Neovim became my IDE',
-    subtitle: 'A quick story about that',
+    subtitle: 'A quick story about it',
     description:
       "It's been a week of snow here in Penza, minus six outside, and walking has become a real pleasure. Fresh air clears my head, and during one of those walks I finally made the decision to create the guide. In this post I share why I switched and what it feels like a week into my new setup.",
     date: '30-11-2026',
