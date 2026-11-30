@@ -24,5 +24,8 @@
     "@tailwindcss/cli": "^4.3.5",
     "lite-server": "^2.6.1",
     "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "prettier-plugin-tailwindcss": "^0.8.1"
   }
 }
