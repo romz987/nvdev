@@ -8,7 +8,7 @@ const userPane = document.querySelector('#user-pane')
 
 function createLoginPane() {
   const a = document.createElement('a')
-  a.className = 'text-2xl'
+  a.className = 'twc-text-lead'
   a.href = 'panel.html'
   a.textContent = 'Login'
   return a
@@ -16,7 +16,7 @@ function createLoginPane() {
 
 function createUserPane() {
   const a = document.createElement('a')
-  a.className = 'text-2xl'
+  a.className = 'twc-text-lead'
   a.href = 'panel.html'
   a.textContent = 'User panel'
   return a
