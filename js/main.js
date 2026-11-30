@@ -1,5 +1,3 @@
-import { initCatalog } from "./plugins/plugins-ui.js";
-
-document.addEventListener('DOMContentLoaded', () => {
-  initCatalog();
-});
+// import { initCatalog } from "./plugins/plugins-ui.js";
+//
+// document.addEventListener('DOMContentLoaded', () => {});

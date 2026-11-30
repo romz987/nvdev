@@ -1,4 +1,4 @@
-import { plugins, CATEGORIES } from '../data.js';
+import { plugins, CATEGORIES } from './data.js';
 
 const filterEl = document.querySelector('#category-filter');
 const catalogEl = document.querySelector('#catalog');
@@ -41,7 +41,7 @@ function updateCatalog() {
   renderCatalog(getFilteredPlugins());
 }
 
-export function initCatalog() {
+function initCatalog() {
   if (catalogEl) {
     renderFilter();
     if (filterEl) filterEl.addEventListener('change', updateCatalog);
@@ -89,9 +89,17 @@ function createPluginCard(plugin) {
   return article;
 }
 
-export function renderCatalog(list = plugins) {
+function renderCatalog(list = plugins) {
   catalogEl.textContent = '';
   const fragment = document.createDocumentFragment();
   list.forEach((plugin) => fragment.appendChild(createPluginCard(plugin)));
   catalogEl.appendChild(fragment);
 }
+
+/* ==========================================================================
+   Activate scripts
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+  initCatalog();
+});
