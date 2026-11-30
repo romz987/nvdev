@@ -1,6 +1,5 @@
 <!doctype html>
 <html lang="en-US">
-
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,13 +8,14 @@
   </head>
 
   <body>
-
-    <header class='border-5 border-red-500 w-full h-46 flex justify-center'>
-      <div class='border w-7xl h-full flex flex-col'>
-        <div class='w-full text-5xl py-8'>Roman Balashov | Software Engineer</div>
-        <div class='border-t flex-1 flex justify-between'>
-          <nav class='flex items-center'>
-            <ul class='text-2xl flex gap-6'>
+    <header class="flex h-46 w-full justify-center border-5 border-red-500">
+      <div class="flex h-full w-7xl flex-col border">
+        <div class="w-full py-8 text-5xl">
+          Roman Balashov | Software Engineer
+        </div>
+        <div class="flex flex-1 justify-between border-t">
+          <nav class="flex items-center">
+            <ul class="flex gap-6 text-2xl">
               <li><a href="index.html">Feed</a></li>
               <li><a href="plugins.html">Neovim plugins</a></li>
               <li><a href="python-ide.html">Neovim python IDE</a></li>
@@ -23,28 +23,25 @@
               <li><a href="about.html">About me</a></li>
             </ul>
           </nav>
-          <div class='flex items-center'>
-            <p class="text-2xl "><a href="login.html">Login</a></p>
+          <div class="flex items-center">
+            <p class="text-2xl"><a href="login.html">Login</a></p>
           </div>
         </div>
       </div>
     </header>
 
-    <main class='border-5 border-yellow-400 flex justify-center'>
-
+    <main class="flex justify-center border-5 border-yellow-400">
       <!-- Wrapper -->
-      <div class='border w-7xl h-full py-8 flex flex-col items-center'>
-
-        <article class='border border-gray-400 shadow w-260 p-16 flex flex-col justify-center items-center'>
+      <div class="flex h-full w-7xl flex-col items-center border py-8">
+        <article
+          class="flex w-260 flex-col items-center justify-center border border-gray-400 p-16 shadow"
+        >
           <h3 class="text-2xl">Neovim Pythob IDE Guide</h3>
           <h3 class="text-lg">Soon...</h3>
         </article>
-
       </div>
-
     </main>
 
-    <!-- <script type="module" src="js/main.js"></script> -->
+    <script type="module" src="js/main.js"></script>
   </body>
-
 </html>
