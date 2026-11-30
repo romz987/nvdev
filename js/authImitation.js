@@ -1,4 +1,4 @@
-const loginForm = document.querySelector('#login-form');
+const loginForm = document.querySelector('#login-form')
 
 const authData = {
   login: 'admin',
@@ -7,21 +7,22 @@ const authData = {
     return (
       formData.get('login') === this.login &&
       formData.get('password') === this.password
-    );
+    )
   },
-};
+}
 
 function login(e) {
-  e.preventDefault();
-  const formData = new FormData(loginForm);
+  e.preventDefault()
+  const formData = new FormData(loginForm)
   if (authData.isValid(formData)) {
-    console.log('you are logined!')
     localStorage.setItem('nvdev.isAuth', 'true')
+    location.replace('index.html')
   }
 }
 
 export function logout() {
   localStorage.removeItem('nvdev.isAuth')
+  location.replace('login.html')
 }
 
 export function isAuthenticated() {
@@ -34,10 +35,10 @@ export function isAuthenticated() {
 
 function initAuthImitation() {
   if (loginForm) {
-    loginForm.addEventListener('submit', login);
+    loginForm.addEventListener('submit', login)
   }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  initAuthImitation();
-});
+  initAuthImitation()
+})
