@@ -18,24 +18,25 @@ function login(e) {
     console.log('you are logined!')
     localStorage.setItem('nvdev.isAuth', 'true')
   }
-  // console.log(formData.get('login'));
-  // console.log(formData.get('password'));
-  // console.log(authData.isValid(formData));
 }
 
-function logout() {}
+export function logout() {
+  localStorage.removeItem('nvdev.isAuth')
+}
 
-function isAuthenticated() {}
+export function isAuthenticated() {
+  return localStorage.getItem('nvdev.isAuth') === 'true'
+}
+
+/* ==========================================================================
+   Activate scripts
+   ========================================================================== */
 
 function initAuthImitation() {
   if (loginForm) {
     loginForm.addEventListener('submit', login);
   }
 }
-
-/* ==========================================================================
-   Activate scripts
-   ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
   initAuthImitation();
