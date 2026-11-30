@@ -1,1 +1,231 @@
 @import "tailwindcss";
+
+/*===================================================================*/
+/*============================= Inputs ==============================*/
+/*===================================================================*/
+
+.twc-input-regular {
+  @apply
+    /* Base */
+    border
+    border-gray-400 
+    bg-white 
+    rounded 
+    py-2 
+    pl-3
+
+    /* Mobile */
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+
+    /* Desktop (xl) */
+
+    /* Desktop (2xl) */
+}
+
+/*===================================================================*/
+/*============================ Buttons ==============================*/
+/*===================================================================*/
+
+.twc-button-accept {
+  @apply
+    /* Base */
+    bg-green-500/80
+    cursor-pointer 
+    rounded 
+    px-6 
+    py-2 
+    text-xl 
+    text-white
+    font-bold 
+
+    /* Mobile */
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+
+    /* Desktop (xl) */
+
+    /* Desktop (2xl) */
+}
+
+.twc-button-error {
+  @apply
+    /* Base */
+    border-2
+    border-red-500/60
+    cursor-pointer 
+    rounded 
+    px-6 
+    py-2 
+    text-xl 
+    text-red-500/80
+    font-bold 
+
+    /* Mobile */
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+
+    /* Desktop (xl) */
+
+    /* Desktop (2xl) */
+}
+
+/*===================================================================*/
+/*=========================== Typography ============================*/
+/*===================================================================*/
+
+.twc-text-h1 {
+  @apply
+    /* Base */
+    text-4xl
+    leading-11
+
+    /* Tablet (md) */
+    md:text-[32px]
+    md:leading-10
+
+    /* Desktop small (lg) */
+    lg:text-5xl
+    lg:leading-14
+
+    /* Desktop (xl) */
+    xl:text-5xl
+    xl:leading-14
+}
+
+.twc-text-h2 {
+  @apply
+    /* Base */
+    text-[28px]
+    leading-9
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+    lg:text-4xl
+    lg:leading-11
+
+    /* Desktop (xl) */
+    xl:text-4xl
+    xl:leading-11
+}
+
+.twc-text-h3 {
+  @apply
+    /* Base */
+    text-2xl
+    leading-8
+
+    /* Tablet (md) */
+    md:text-2xl
+    md:leading-8
+
+    /* Desktop small (lg) */
+    lg:text-[28px]
+    lg:leading-9
+
+    /* Desktop (xl) */
+    xl:text-[28px]
+    xl:leading-9
+}
+
+.twc-text-h4 {
+  @apply
+    /* Base */
+    text-lg
+    leading-8.5
+
+    /* Tablet (md) */
+    md:text-xl
+    md:leading-7
+
+    /* Desktop small (lg) */
+    lg:text-[22px]
+    lg:leading-7.5
+
+    /* Desktop (xl) */
+    xl:text-[22px]
+    xl:leading-7.5
+}
+
+.twc-text-body {
+  @apply
+    /* Base */
+    text-base
+    leading-6.5
+
+    /* Tablet (md) */
+    md:text-base
+    md:leading-6.5
+
+    /* Desktop small (lg) */
+    lg:text-base
+    lg:leading-6.5
+
+    /* Desktop (xl) */
+    xl:text-base
+    xl:leading-6.5
+}
+
+.twc-text-caption {
+  @apply
+    /* Base */
+    text-sm
+    leading-5
+
+    /* Tablet (md) */
+    md:text-sm
+    md:leading-5
+
+    /* Desktop small (lg) */
+    lg:text-sm
+    lg:leading-5
+
+    /* Desktop (xl) */
+    xl:text-sm
+    xl:leading-5
+}
+
+@utility twc-text-lead {
+  @apply
+    /* Base */
+    text-lg
+    leading-7
+
+    /* Mobile */
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+    lg:text-xl
+
+    /* Desktop (xl) */
+
+    /* Desktop (2xl) */
+}
+
+.twc-text-display {
+  @apply
+    /* Base */
+    text-[32px]
+    leading-10
+
+    /* Mobile */
+
+    /* Tablet (md) */
+
+    /* Desktop small (lg) */
+    lg:text-[40px]
+    lg:leading-12
+
+    /* Desktop (xl) */
+
+    /* Desktop (2xl) */
+}
+
