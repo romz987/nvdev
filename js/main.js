@@ -28,7 +28,6 @@ function createUserPane() {
 
 function renderUserPane() {
   if (userPane && isAuthenticated()) {
-    console.log('you are in');
     userPane.append(createUserPane())
   } else {
     userPane.append(createLoginPane())
