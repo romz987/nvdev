@@ -1,4 +1,4 @@
-import { renderCatalog, initCatalog } from "./ui.js";
+import { initCatalog } from "./plugins/plugins-ui.js";
 
 document.addEventListener('DOMContentLoaded', () => {
   initCatalog();
