@@ -28,7 +28,7 @@ function createPostCard(post) {
 
   const tags = document.createElement('p')
   tags.className = 'pt-1 text-sm italic'
-  tags.textContent = post.date
+  tags.textContent = post.tags
 
   article.append(title, subtitle, desc, date, tags)
   return article
