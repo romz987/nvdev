@@ -1,4 +1,4 @@
-import { isAuthenticated } from "../authImitation.js";
+import { isAuthenticated } from '../authImitation.js'
 
 function redirectIfAuthenticated() {
   if (isAuthenticated()) {
@@ -11,6 +11,5 @@ function redirectIfAuthenticated() {
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  redirectIfAuthenticated();
-});
-
+  redirectIfAuthenticated()
+})

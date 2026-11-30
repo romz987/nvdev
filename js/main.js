@@ -1,24 +1,24 @@
-import { isAuthenticated } from './authImitation.js';
+import { isAuthenticated } from './authImitation.js'
 
-const userPane = document.querySelector('#user-pane');
+const userPane = document.querySelector('#user-pane')
 
 /* ==========================================================================
    Create login or user pane
    ========================================================================== */
 
 function createLoginPane() {
-  const a = document.createElement('a');
-  a.className = 'text-2xl';
-  a.href = 'panel.html';
-  a.textContent = 'Login';
+  const a = document.createElement('a')
+  a.className = 'text-2xl'
+  a.href = 'panel.html'
+  a.textContent = 'Login'
   return a
 }
 
 function createUserPane() {
-  const a = document.createElement('a');
-  a.className = 'text-2xl';
-  a.href = 'panel.html';
-  a.textContent = 'User panel';
+  const a = document.createElement('a')
+  a.className = 'text-2xl'
+  a.href = 'panel.html'
+  a.textContent = 'User panel'
   return a
 }
 
@@ -39,5 +39,5 @@ function renderUserPane() {
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  renderUserPane();
-});
+  renderUserPane()
+})

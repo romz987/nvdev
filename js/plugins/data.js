@@ -10,7 +10,7 @@ export const CATEGORIES = [
   { value: 'linting', label: 'Линтеры и диагностика' },
   { value: 'ai', label: 'AI-ассистенты' },
   { value: 'file-tree', label: 'Файловое дерево' },
-];
+]
 
 export const plugins = [
   // ---------- NvChad core (interface) ----------
@@ -788,4 +788,4 @@ export const plugins = [
     type: 'debugger',
     ecosystem: ['js-ts'],
   },
-];
+]

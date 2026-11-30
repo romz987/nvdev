@@ -1,7 +1,7 @@
 // prettier.config.mjs
 /** @type {import("prettier").Config} */
 const config = {
-  semi: true,
+  semi: false,
   singleQuote: true,
   tabWidth: 2,
   printWidth: 80,
