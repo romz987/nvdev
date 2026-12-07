@@ -100,10 +100,22 @@ function createModalWindow({ name, url, description }) {
   const modalBackground = document.createElement('div')
   modalBackground.className =
     'fixed inset-0 z-50 h-full w-full bg-black/80 backdrop-blur-lg p-20 flex justify-center items-center'
+  modalBackground.addEventListener('click', (e) => {
+    if (e.target === modalBackground) {
+      modalBackground.remove()
+    }
+  })
 
   const modalWindow = document.createElement('div')
   modalWindow.className =
-    'border border-white rounded-2xl bg-white w-7xl p-12 flex flex-col items-center gap-2'
+    'relative border border-white rounded-3xl bg-white w-7xl p-12 flex flex-col items-center gap-2'
+
+  const close = document.createElement('div')
+  close.className = 'absolute right-6 top-6 text-2xl px-2 cursor-pointer'
+  close.textContent = '\u2718'
+  close.addEventListener('click', () => {
+    modalBackground.remove()
+  })
 
   const header = document.createElement('h2')
   header.className = 'twc-text-h2'
@@ -121,7 +133,7 @@ function createModalWindow({ name, url, description }) {
   desc.textContent = description
 
   linkWrapper.append(link)
-  modalWindow.append(header, linkWrapper, desc)
+  modalWindow.append(header, linkWrapper, desc, close)
   modalBackground.append(modalWindow)
   return modalBackground
 }
