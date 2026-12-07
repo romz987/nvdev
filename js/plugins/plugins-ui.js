@@ -59,8 +59,12 @@ function createPluginCard(plugin) {
   article.className = 'border-2 border-gray-200 w-[98%] p-6 shadow'
 
   const name = document.createElement('h3')
-  name.className = 'text-3xl'
+  name.className = 'text-3xl cursor-pointer'
   name.textContent = plugin.repo
+  name.addEventListener('click', () => {
+    const modal = createModalWindow(plugin)
+    document.body.append(modal)
+  })
 
   const desc = document.createElement('p')
   desc.className = 'pt-2'
