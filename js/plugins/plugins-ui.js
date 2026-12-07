@@ -100,7 +100,7 @@ function renderCatalog(list = plugins) {
   catalogEl.appendChild(fragment)
 }
 
-function createModalWindow({ name, url, description }) {
+function createModalWindow({ name, url, fullDescription }) {
   const modalBackground = document.createElement('div')
   modalBackground.className =
     'fixed inset-0 z-50 h-full w-full bg-black/80 backdrop-blur-lg p-20 flex justify-center items-center'
@@ -134,7 +134,7 @@ function createModalWindow({ name, url, description }) {
 
   const desc = document.createElement('p')
   desc.className = 'twc-text-lead pt-4'
-  desc.textContent = description
+  desc.textContent = fullDescription
 
   linkWrapper.append(link)
   modalWindow.append(header, linkWrapper, desc, close)
