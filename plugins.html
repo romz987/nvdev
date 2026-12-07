@@ -10,12 +10,12 @@
   <body>
     <header class="flex h-46 w-full justify-center border-5 border-red-500">
       <div class="flex h-full w-7xl flex-col border">
-        <div class="w-full py-8 twc-text-h1">
+        <div class="twc-text-h1 w-full py-8">
           Roman Balashov | Software Engineer
         </div>
         <div class="flex flex-1 justify-between border-t">
           <nav class="flex items-center">
-            <ul class="flex gap-6 twc-text-lead">
+            <ul class="twc-text-lead flex gap-6">
               <li><a href="index.html">Feed</a></li>
               <li><a href="plugins.html">Neovim plugins</a></li>
               <li><a href="python-ide.html">Neovim python IDE</a></li>
@@ -56,8 +56,22 @@
           id="catalog"
           class="flex w-full flex-col items-center gap-6 border border-blue-300 py-8"
         ></section>
+
       </div>
     </main>
+
+    <!-- Modal window -->
+    <div
+      class="fixed inset-0 z-50 h-full w-full border-8 border-green-500 bg-black/80 backdrop-blur-lg p-20 flex justify-center items-center"
+    >
+      <div class="border border-white rounded-2xl bg-white w-7xl h-400 p-12 flex flex-col items-center gap-2">
+        <h3 class='twc-text-h2'>nvzone-menu</h3>
+        <div class='cursor-pointer bg-gray-400/30 rounded-lg px-8 py-1 text-gray-600 '>
+          <a href="https://github.com/nvzone/menu">https://github.com/nvzone/menu</a>
+        </div>
+        <p class='twc-text-lead pt-4'>Движок тем NvChad: управление цветовыми схемами, переопределение highlight-групп, интеграции с плагинами. Движок тем NvChad: управление цветовыми схемами, переопределение highlight-групп, интеграции с плагинами. Движок тем NvChad: управление цветовыми схемами, переопределение highlight-групп, интеграции с плагинами.</p>
+      </div>
+    </div>
 
     <script type="module" src="js/plugins/plugins-ui.js"></script>
     <script type="module" src="js/main.js"></script>
