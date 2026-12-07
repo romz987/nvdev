@@ -51,7 +51,7 @@ function initCatalog() {
 }
 
 /* ==========================================================================
-   Create plugin card
+   Create elements
    ========================================================================== */
 
 function createPluginCard(plugin) {
@@ -94,6 +94,36 @@ function renderCatalog(list = plugins) {
   const fragment = document.createDocumentFragment()
   list.forEach((plugin) => fragment.appendChild(createPluginCard(plugin)))
   catalogEl.appendChild(fragment)
+}
+
+function createModalWindow({ name, url, description }) {
+  const modalBackground = document.createElement('div')
+  modalBackground.className =
+    'fixed inset-0 z-50 h-full w-full bg-black/80 backdrop-blur-lg p-20 flex justify-center items-center'
+
+  const modalWindow = document.createElement('div')
+  modalWindow.className =
+    'border border-white rounded-2xl bg-white w-7xl p-12 flex flex-col items-center gap-2'
+
+  const header = document.createElement('h2')
+  header.className = 'twc-text-h2'
+  header.textContent = name
+
+  const linkWrapper = document.createElement('div')
+  linkWrapper.className = 'cursor-pointer bg-gray-400/30 rounded-lg px-8 py-1 text-gray-600'
+
+  const link = document.createElement('a')
+  link.href = url
+  link.textContent = url.replace(/^https?:\/\//, '')
+
+  const desc = document.createElement('p')
+  desc.className = 'twc-text-lead pt-4'
+  desc.textContent = description
+
+  linkWrapper.append(link)
+  modalWindow.append(header, linkWrapper, desc)
+  modalBackground.append(modalWindow)
+  return modalBackground
 }
 
 /* ==========================================================================
